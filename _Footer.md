@@ -1,0 +1,1 @@
+<div align="center"><sub>XLerp · 轻量级自托管进销存 / ERP · 数据留在自己机器里</sub></div>
